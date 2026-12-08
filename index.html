@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مقياس سرعة الإنترنت الحقيقي</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="brand">⚡ مقياس سرعة الإنترنت الحقيقي</div>
+        <button id="clearHistoryBtn" class="btn-ghost">مسح السجل</button>
+    </header>
+
+    <main class="container">
+        <section class="meter-card">
+            <div class="speed-display">
+                <div id="speedValue" class="speed-num">0.0</div>
+                <div class="speed-unit">Mbps</div>
+            </div>
+
+            <p id="statusText" class="status-text">جاهز لقياس سرعة اتصالك الفعلية الآن</p>
+
+            <div class="progress-wrap">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <span>Ping</span>
+                    <strong id="pingValue">-- ms</strong>
+                </div>
+                <div class="metric-box">
+                    <span>Jitter</span>
+                    <strong id="jitterValue">-- ms</strong>
+                </div>
+                <div class="metric-box">
+                    <span>البيانات المختبرة</span>
+                    <strong id="bytesValue">0 MB</strong>
+                </div>
+            </div>
+
+            <button id="startTestBtn" class="btn-start">ابدأ قياس السرعة</button>
+        </section>
+
+        <section class="history-card">
+            <h2>سجل القياسات السابقة</h2>
+            <div id="historyList" class="history-list"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
